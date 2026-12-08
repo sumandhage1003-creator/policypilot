@@ -1,0 +1,30 @@
+{"q": "Which AI practices are banned outright under the AI Act?", "expect": ["EU AI Act, Article 5"]}
+{"q": "Can an employer use AI to infer employees' emotions at work?", "expect": ["EU AI Act, Article 5"]}
+{"q": "Is social scoring by public authorities allowed?", "expect": ["EU AI Act, Article 5"]}
+{"q": "How do I know if my AI system counts as high-risk?", "expect": ["EU AI Act, Article 6"]}
+{"q": "Is an AI tool that filters job applications considered high-risk?", "expect": ["EU AI Act, Article 6", "EU AI Act, Annex III"]}
+{"q": "What risk management system must a provider of a high-risk AI system set up?", "expect": ["EU AI Act, Article 9"]}
+{"q": "What are the data and data governance requirements for training data of high-risk systems?", "expect": ["EU AI Act, Article 10"]}
+{"q": "What technical documentation is required for a high-risk AI system?", "expect": ["EU AI Act, Article 11"]}
+{"q": "Do high-risk AI systems need automatic logging of events?", "expect": ["EU AI Act, Article 12"]}
+{"q": "What information must providers give deployers so they can interpret the system's output?", "expect": ["EU AI Act, Article 13"]}
+{"q": "What does human oversight of a high-risk AI system require?", "expect": ["EU AI Act, Article 14"]}
+{"q": "What accuracy, robustness and cybersecurity requirements apply to high-risk AI?", "expect": ["EU AI Act, Article 15"]}
+{"q": "Does a provider need a quality management system?", "expect": ["EU AI Act, Article 17"]}
+{"q": "What are the obligations of companies that deploy (use) a high-risk AI system?", "expect": ["EU AI Act, Article 26"]}
+{"q": "When is a fundamental rights impact assessment required?", "expect": ["EU AI Act, Article 27"]}
+{"q": "Must users be told they are talking to a chatbot?", "expect": ["EU AI Act, Article 50"]}
+{"q": "Do deepfakes have to be labelled as AI-generated?", "expect": ["EU AI Act, Article 50"]}
+{"q": "What obligations apply to providers of general-purpose AI models?", "expect": ["EU AI Act, Article 53"]}
+{"q": "What are the fines for breaking the AI Act?", "expect": ["EU AI Act, Article 99"]}
+{"q": "Do staff using AI need AI literacy training?", "expect": ["EU AI Act, Article 4"]}
+{"q": "What post-market monitoring must providers do?", "expect": ["EU AI Act, Article 72"]}
+{"q": "Who must report serious incidents involving high-risk AI?", "expect": ["EU AI Act, Article 73"]}
+{"q": "Do people have a right not to be subject to decisions based solely on automated processing?", "expect": ["GDPR, Article 22"]}
+{"q": "When is a data protection impact assessment needed?", "expect": ["GDPR, Article 35"]}
+{"q": "What are the principles relating to processing of personal data?", "expect": ["GDPR, Article 5"]}
+{"q": "What legal bases make processing of personal data lawful?", "expect": ["GDPR, Article 6"]}
+{"q": "Can we process health or ethnic-origin data to test for bias?", "expect": ["GDPR, Article 9", "EU AI Act, Article 10"]}
+{"q": "How quickly must a personal data breach be notified to the supervisory authority?", "expect": ["GDPR, Article 33"]}
+{"q": "What is data protection by design and by default?", "expect": ["GDPR, Article 25"]}
+{"q": "Can a person ask us to delete their data from our training set?", "expect": ["GDPR, Article 17"]}
